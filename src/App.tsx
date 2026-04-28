@@ -1,3 +1,4 @@
+import { Button, HStack } from "@chakra-ui/react"
 import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
@@ -28,6 +29,11 @@ function App() {
         >
           Count is {count}
         </button>
+    <HStack>
+      <Button>Click me</Button>
+      <Button>Click me</Button>
+    </HStack>
+        
       </section>
 
       <div className="ticks"></div>
